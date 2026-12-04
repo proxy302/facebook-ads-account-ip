@@ -64,8 +64,6 @@ Ad accounts and Pages never need their own IP: they are assets, reached through 
 
 At Proxy302 a static ISP IP is sold per IP, as HTTP or SOCKS5 (chosen at purchase), at the same price in every country: 1 day $0.50, 30 days $7.99, 60 days $15.98, 90 days $23.97.
 
-Black Friday, 24 Nov to 4 Dec 2026 (UTC+8): static ISP 60 days $14.00 and 90 days $18.00; 1 to 30 days unchanged. <!-- bf2026 -->
-
 Countries are listed on [proxy302.com/locations](https://proxy302.com/locations/), prices on [proxy302.com/pricing](https://proxy302.com/pricing/). Pick the country where the person works, not where the ads run: an advertiser in Germany targeting Brazil still works from a German IP.
 
 ## 5. Setting it up
